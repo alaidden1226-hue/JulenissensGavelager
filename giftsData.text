@@ -1,0 +1,30 @@
+[
+  {
+    "GiftName": "box",
+    "ReceiverName": "Tom",
+    "ReceiverAge": 18,
+    "IsWrapped": false,
+    "Price": 50
+  },
+  {
+    "GiftName": "box",
+    "ReceiverName": "Tom",
+    "ReceiverAge": 18,
+    "IsWrapped": false,
+    "Price": 50
+  },
+  {
+    "GiftName": "box",
+    "ReceiverName": "Tom",
+    "ReceiverAge": 18,
+    "IsWrapped": false,
+    "Price": 50
+  },
+  {
+    "GiftName": "box",
+    "ReceiverName": "Tom",
+    "ReceiverAge": 18,
+    "IsWrapped": false,
+    "Price": 50
+  }
+]
