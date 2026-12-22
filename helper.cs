@@ -5,7 +5,18 @@ public     enum DataType{text,age,boolean,price}
 
 public class helper
 {
-    
+   static public string GetYesOrNo(bool isWarrped)
+    {
+        if (isWarrped)
+        {
+            return "Yes";
+        }
+        else
+        {
+            return "No";
+        }
+
+    }
   static public string EnterData(DataType dataType,string errorMessage)
     {
         bool exit=false;
@@ -20,6 +31,7 @@ public class helper
             case DataType.text:
             if (!string.IsNullOrEmpty(text.Trim()))
                     {
+                        if (text.Length>18) text=text.Substring(0,18);
                         exit=true;   
                     }
             break;   

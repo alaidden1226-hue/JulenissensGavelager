@@ -9,11 +9,8 @@
         public int ReceiverAge { get; set; }
         public bool IsWrapped { get; set; }
         public double Price { get; set; }
+        public bool IsDelivered{ get; set; }
+        public DateOnly SaveDate{ get; set; }
     //public DateTime Dato { get; set; } 
 
-//for test
-    public override string ToString()
-    {
-        return $"{GiftName}|{ReceiverName}|{ReceiverAge}|{IsWrapped}|{Price}";
-    }
     }

@@ -1,30 +1,48 @@
 [
   {
-    "GiftName": "box",
-    "ReceiverName": "Tom",
-    "ReceiverAge": 18,
+    "GiftName": "Led-Lys",
+    "ReceiverName": "Johanna",
+    "ReceiverAge": 30,
     "IsWrapped": false,
-    "Price": 50
+    "Price": 200,
+    "IsDelivered": false,
+    "SaveDate": "2026-12-22"
   },
   {
-    "GiftName": "box",
-    "ReceiverName": "Tom",
-    "ReceiverAge": 18,
-    "IsWrapped": false,
-    "Price": 50
+    "GiftName": "Sminkespeil",
+    "ReceiverName": "Monica",
+    "ReceiverAge": 55,
+    "IsWrapped": true,
+    "Price": 300,
+    "IsDelivered": false,
+    "SaveDate": "2026-12-22"
   },
   {
-    "GiftName": "box",
-    "ReceiverName": "Tom",
-    "ReceiverAge": 18,
-    "IsWrapped": false,
-    "Price": 50
+    "GiftName": "Digitalkamera",
+    "ReceiverName": "Camilla",
+    "ReceiverAge": 30,
+    "IsWrapped": true,
+    "Price": 499,
+    "IsDelivered": false,
+    "SaveDate": "2026-12-22"
   },
   {
-    "GiftName": "box",
-    "ReceiverName": "Tom",
-    "ReceiverAge": 18,
+    "GiftName": "H\u00E5ndmikser",
+    "ReceiverName": "Inger",
+    "ReceiverAge": 35,
     "IsWrapped": false,
-    "Price": 50
+    "Price": 399,
+    "IsDelivered": false,
+    "SaveDate": "2026-12-22"
+  },
+  {
+    "GiftName": "Thermos Compact",
+    "ReceiverName": "Kristina",
+    "ReceiverAge": 40,
+    "IsWrapped": true,
+    "Price": 249,
+    "IsDelivered": false,
+    "SaveDate": "2026-12-22"
   }
-]
+  
+  ]

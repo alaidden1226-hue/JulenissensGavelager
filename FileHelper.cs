@@ -24,7 +24,7 @@ public static void SaveGiftToFile(List<Gift> gifts,string path)
             
         }else
         {
-            return null;
+            return new List<Gift>();
 
         }
 
